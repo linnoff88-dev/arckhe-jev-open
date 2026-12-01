@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-![jev-open — especialista local de triagem](guia/assets/banner.jpg)
+![jev-open — especialista local de triagem](capa/capa.png)
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-jev-open/guia/es/**
 
 Especialista clasificador **local y de código abierto** al estilo Jev: el modelo lee un documento y responde preguntas fijas con 3 respuestas (cumple / contradice / sin evidencia), y el código aplica las reglas de negocio. La incertidumbre pasa a revisión.
 

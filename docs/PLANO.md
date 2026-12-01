@@ -26,7 +26,7 @@ A entrega é um molde em que cada novo domínio entra preenchendo uma ficha e um
 ## 3. Estrutura proposta do repositório
 
 ```
-jev-open/
+arckhe-jev-open/
 ├── AGENTS.md  README.md  CHANGELOG.md  pyproject.toml  uv.lock
 ├── core/                      # motor genérico (independe de domínio)
 │   ├── schema.py              # valida ficha + registros (N candidatos, nêo fixo em 3)
